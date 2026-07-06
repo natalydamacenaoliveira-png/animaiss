@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voz Animal | Blog de Conscientização</title>
+    <style>
+        /* Configurações Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f7f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #1e293b;
+            color: #fff;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        /* Menu de Navegação */
+        nav {
+            background-color: #0f172a;
+            display: flex;
+            justify-content: center;
+            padding: 0.8rem;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Conteúdo Principal */
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 2rem;
+        }
+
+        /* Artigos */
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        article {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        article .tag {
+            background-color: #ef4444;
+            color: white;
+            padding: 0.2rem 0.6rem;
+            font-size: 0.8rem;
+            border-radius: 4px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        article h2 {
+            margin: 0.5rem 0;
+            color: #0f172a;
+        }
+
+        article .meta {
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-bottom: 1rem;
+        }
+
+        article p {
+            margin-bottom: 1rem;
+            color: #475569;
+        }
+
+        article .read-more {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        article .read-more:hover {
+            text-decoration: underline;
+        }
+
+        /* Barra Lateral (Sidebar) */
+        aside {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .widget {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .widget h3 {
+            color: #0f172a;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+
+        .widget p {
+            font-size: 0.95rem;
+            color: #475569;
+            margin-bottom: 1rem;
+        }
+
+        .btn-denuncie {
+            display: block;
+            background-color: #dc2626;
+            color: white;
+            text-align: center;
+            padding: 0.75rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-denuncie:hover {
+            background-color: #b91c1c;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho do Blog -->
+    <header>
+        <h1>Voz Animal</h1>
+        <p>Conscientização, proteção e combate ao maltrato de animais</p>
+    </header>
+
+    <!-- Menu de Navegação -->
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Artigos</a>
+        <a href="#">Como Ajudar</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <!-- Área de Conteúdo -->
+    <div class="container">
+        
+        <!-- Lista de Postagens -->
+        <main>
+            <article>
+                <span class="tag">Legislação</span>
+                <h2>Como denunciar maus-tratos a animais de forma legal?</h2>
+                <div class="meta">Postado em 6 de Julho de 2026 por Redação</div>
+                <p>Saber como agir diante de uma situação de abuso ou negligência contra animais é fundamental para salvar vidas. No Brasil, o maltrato é crime ambiental protegido pela Lei nº 9.605/98...</p>
+                <a href="#" class="read-more">Ler artigo completo →</a>
+            </article>
+
+            <article>
+                <span class="tag">Conscientização</span>
+                <h2>Sinais silenciosos de que um animal está sofrendo negligência</h2>
+                <div class="meta">Postado em 4 de Julho de 2026 por Dr. Silva</div>
+                <p>Muitas vezes o sofrimento não é físico ou visível logo de cara. A falta de abrigo adequado para chuva e sol, restrição constante de correntes curtas e a falta de água limpa configuram crime...</p>
+                <a href="#" class="read-more">Ler artigo completo →</a>
+            </article>
+        </main>
+
+        <!-- Barra Lateral -->
+        <aside>
+            <div class="widget">
+                <h3>Emergência</h3>
+                <p>Presenciou um crime de maus-tratos agora mesmo? Chame as autoridades imediatamente.</p>
+                <a href="tel:190" class="btn-denuncie">Ligar para Polícia (190)</a>
+            </div>
+
+            <div class="widget">
+                <h3>Sobre o Blog</h3>
+                <p>Este espaço é dedicado a informar, educar e dar voz àqueles que não podem se defender. Juntos podemos mudar essa realidade.</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Voz Animal - Blog Informativo e Independente.</p>
+    </footer>
+
+</body>
+</html>
